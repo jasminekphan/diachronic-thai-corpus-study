@@ -11,7 +11,7 @@ The historical text corpus used in this study was provided for academic coursewo
 
 ## Key Observations (N-Gram Analysis)
 * **Preceding contexts (`\w+ ว่า`):** Frequent patterns include speech/reporting and cognition verbs or framing expressions (reproach) such as *เรียกว่า*, *จึ่งว่า*, *จึงว่า*, *ได้ว่า*, *ถามว่า*, *เขาว่า*, and *เห็นว่า*, pointing to verb/quotative environments.
-* **Following contexts (`ว่า+ \w`):** Frequent patterns include modal/aspectual and clause-building markers (complementizer) such as *ว่าอะไร*, *ว่ารีบ*, *ว่าดังนี้*, *ว่าไซร้*, *ว่าด้วย*, and *ว่าการ*, reflecting embedded clauses and grammaticalized framing.
+* **Following contexts (`ว่า+ \w`):** Frequent patterns include modal and clause-building markers (complementizer) such as *ว่าอะไร*, *ว่ารีบ*, *ว่าดังนี้*, *ว่าไซร้*, *ว่าด้วย*, and *ว่าการ*, reflecting embedded clauses and grammaticalized framing.
 * **Scope Note:** These observations reflect surface 2-gram frequencies across the 55-file coursework corpus (`my_corpus`, 781,008 tokens) rather than full syntactic disambiguation or normalized diachronic rates.
 
 ## Repository Structure
